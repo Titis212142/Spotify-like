@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: soundflow-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm run server
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: CLIENT_URL
+        value: https://soundflow-frontend.onrender.com
+      - key: YOUTUBE_API_KEY
+        sync: false

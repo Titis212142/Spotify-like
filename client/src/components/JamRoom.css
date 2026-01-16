@@ -1,0 +1,102 @@
+.jam-room {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #121212;
+}
+
+.jam-header {
+  background: #000000;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header-left h2 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.room-info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.room-id {
+  background: #2a2a2a;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-family: monospace;
+  color: #b3b3b3;
+}
+
+.users-count {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.leave-button {
+  padding: 10px 20px;
+  background: transparent;
+  color: #fff;
+  border-radius: 500px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.leave-button:hover {
+  background: #2a2a2a;
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: scale(1.05);
+}
+
+.jam-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-bottom: 90px; /* Espace pour le player fixe en bas */
+}
+
+.jam-main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.queue-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .jam-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .room-info {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .jam-main {
+    padding: 20px;
+  }
+}
